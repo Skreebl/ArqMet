@@ -1,4 +1,4 @@
 {
-  "analysis": "Análise Diurna (10:30 - 16:30) - Hoje 27/12/2026:\n🌡️ Temp: Mais frio (14.5°C face a 15.6°C ontem).\n☁️ Nuvens: Mais nublado (55% face a 15%).\n💨 Vento: Vento mais forte (18.6 km/h face a 10.5 km/h).\n💧 Humidade: Mais húmido (78% face a 61%).\n📈 VPD: VPD total inferior devido à menor demanda hídrica (-45.8%). Carga: 2.6 (Ontem: 4.9).",
-  "action": "Reduzir a % de drenagem"
+  "analysis": "Análise Diurna (10:30 - 16:30) - Hoje 28/12/2026:\n🌡️ Temp: Mais quente (15.5°C face a 14.5°C ontem).\n☁️ Nuvens: Mais sol (3% face a 55%).\n💨 Vento: Vento mais fraco (13.6 km/h face a 16.9 km/h).\n💧 Humidade: Mais seco (57% face a 78%).\n📈 VPD: VPD total superior devido à maior demanda hídrica (+103.6%). Carga: 5.4 (Ontem: 2.6).",
+  "action": "Aumentar a % de drenagem"
 }
